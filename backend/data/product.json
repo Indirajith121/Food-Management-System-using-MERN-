@@ -1,0 +1,144 @@
+[
+    
+{        
+"name":"Wireless Headphones",
+"price":"3500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"4.7",
+"images":[
+{"image":"/images/products/1.jpg"},
+{"image":"/images/products/1.jpg"}
+],
+"category":"Electronics",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    },
+
+
+
+
+
+    {
+        
+"name":"Wireless Headphones",
+"price":"3500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"4.1",
+"images":[
+{"image":"/images/products/1.jpg"},
+{"image":"/images/products/1.jpg"}
+],
+"category":"Electronics",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    },
+
+
+
+
+
+
+     {
+        
+"name":"EarPhones",
+"price":"10500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"4.1",
+"images":[
+{"image":"/images/products/3.jpg"},
+{"image":"/images/products/3.jpg"}
+],
+"category":"Electronics",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    },
+
+
+
+
+
+     {
+        
+"name":"EarPhones",
+"price":"1500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"4.5",
+"images":[
+{"image":"/images/products/4.jpg"},
+{"image":"/images/products/4.jpg"}
+],
+"category":"Electronics",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    },
+
+
+
+
+
+
+
+
+     {
+        
+"name":"Shoes",
+"price":"1500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"4.1",
+"images":[
+{"image":"/images/products/5.jpg"},
+{"image":"/images/products/5.jpg"}
+],
+"category":"Soes",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    }, 
+    
+    
+    
+    
+    
+    
+    {
+        
+"name":"461",
+"price":"100500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"3.9",
+"images":[
+{"image":"/images/products/6.jpg"},
+{"image":"/images/products/6.jpg"}
+],
+"category":"Laptops",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    },
+     
+    
+    
+    
+    
+    
+    
+    {
+        
+"name":"Laptop",
+"price":"100500",
+"description":"Noise-cancelling over-ear headphones",
+"rating":"4.6",
+"images":[
+{"image":"/images/products/7.jpg"},
+{"image":"/images/products/7.jpg"}
+],
+"category":"Laptops",
+"seller":"AudioHub",
+"stock":"30",
+"numOfReview":"25"
+    }
+]
